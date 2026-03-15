@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivam kolpe— Creative Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-bar"></div>
+    <span class="loader-text">Loading...</span>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">AM<span class="dot">.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Hire Me</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag reveal">
+        <span class="tag-dot"></span>
+        Available for freelance work
+      </div>
+      <h1 class="hero-title reveal">
+        <span class="line">Creative</span>
+        <span class="line italic">Developer</span>
+        <span class="line">&amp; Designer</span>
+      </h1>
+      <p class="hero-desc reveal">
+        I craft digital experiences that live at the intersection of<br />
+        beautiful design and elegant engineering.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="projects.html" class="btn btn-primary">View My Work</a>
+        <a href="about.html" class="btn btn-ghost">About Me →</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-stats reveal">
+      <div class="stat">
+        <span class="stat-num" data-target="47">0</span>
+        <span class="stat-label">Projects Done</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-target="5">0</span>
+        <span class="stat-label">Years Exp.</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-target="30">0</span>
+        <span class="stat-label">Happy Clients</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-wrap">
+    <div class="marquee">
+      <span>UI/UX Design</span><span class="sep">✦</span>
+      <span>Web Development</span><span class="sep">✦</span>
+      <span>React & Node.js</span><span class="sep">✦</span>
+      <span>Brand Identity</span><span class="sep">✦</span>
+      <span>Motion Design</span><span class="sep">✦</span>
+      <span>UI/UX Design</span><span class="sep">✦</span>
+      <span>Web Development</span><span class="sep">✦</span>
+      <span>React & Node.js</span><span class="sep">✦</span>
+      <span>Brand Identity</span><span class="sep">✦</span>
+      <span>Motion Design</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- Featured Projects -->
+  <section class="section" id="featured">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Selected Work</span>
+        <h2 class="section-title reveal">Featured <em>Projects</em></h2>
+        <a href="projects.html" class="section-link">View All →</a>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card project-large reveal">
+          <div class="project-img">
+            <div class="project-placeholder p1"></div>
+            <div class="project-overlay">
+              <a href="projects.html" class="project-link-btn">View Case Study →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>React</span><span>Node.js</span><span>PostgreSQL</span>
+            </div>
+            <h3>NexaBank — Digital Banking</h3>
+            <p>A full-stack fintech platform redesign with real-time transactions and analytics dashboard.</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-img">
+            <div class="project-placeholder p2"></div>
+            <div class="project-overlay">
+              <a href="projects.html" class="project-link-btn">View Case Study →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>Vue.js</span><span>Three.js</span></div>
+            <h3>Aura — Portfolio CMS</h3>
+            <p>A 3D-powered portfolio builder with drag-and-drop CMS.</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-img">
+            <div class="project-placeholder p3"></div>
+            <div class="project-overlay">
+              <a href="projects.html" class="project-link-btn">View Case Study →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>Next.js</span><span>Stripe</span></div>
+            <h3>Lumé — E-Commerce Platform</h3>
+            <p>Luxury goods storefront with immersive product experiences.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Ribbon -->
+  <section class="section skills-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Expertise</span>
+        <h2 class="section-title reveal">What I <em>Do Best</em></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-icon">⬡</div>
+          <h3>Frontend Development</h3>
+          <p>React, Vue, Next.js, Three.js — pixel-perfect, performant UIs.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:92%"></div></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">◈</div>
+          <h3>Backend Engineering</h3>
+          <p>Node.js, Express, REST APIs, GraphQL, PostgreSQL, MongoDB.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">◉</div>
+          <h3>UI/UX Design</h3>
+          <p>Figma, design systems, prototyping, user research & testing.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">◆</div>
+          <h3>Motion & 3D</h3>
+          <p>GSAP, Framer Motion, Three.js, WebGL shaders, animations.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <span class="section-tag">Testimonials</span>
+      <h2 class="section-title reveal">What Clients <em>Say</em></h2>
+      <div class="testimonials-grid">
+        <div class="testimonial reveal">
+          <p class="testi-quote">"Alex delivered beyond our expectations. The attention to detail and design sensibility was truly outstanding."</p>
+          <div class="testi-author">
+            <div class="testi-avatar av1">MR</div>
+            <div>
+              <strong>Marcus Reed</strong>
+              <span>CEO, NexaBank</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial reveal">
+          <p class="testi-quote">"The best developer I've ever worked with. Fast, creative, and communicates brilliantly throughout the project."</p>
+          <div class="testi-author">
+            <div class="testi-avatar av2">SL</div>
+            <div>
+              <strong>Sophia Laurent</strong>
+              <span>Founder, Lumé</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial reveal">
+          <p class="testi-quote">"Our website traffic tripled after the redesign. Alex turned our vision into an extraordinary digital experience."</p>
+          <div class="testi-author">
+            <div class="testi-avatar av3">JK</div>
+            <div>
+              <strong>James Kim</strong>
+              <span>Dir. of Product, Aura</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="cta-bg">
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="container">
+      <h2 class="cta-title reveal">Let's build something <em>extraordinary</em></h2>
+      <p class="reveal">Have a project in mind? I'd love to collaborate.</p>
+      <a href="contact.html" class="btn btn-primary btn-lg reveal">Start a Project →</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">AM<span class="dot">.</span></a>
+        <p>Crafting digital experiences with purpose and precision.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Connect</h4>
+        <div class="social-links">
+          <a href="#">GitHub</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Dribbble</a>
+          <a href="#">Twitter</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Alex Mercer. All rights reserved.</span>
+      <span>Designed & Built with ♥</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

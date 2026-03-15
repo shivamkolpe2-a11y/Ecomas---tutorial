@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Alex Mercer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+  <div class="loader" id="loader"><div class="loader-bar"></div><span class="loader-text">Loading...</span></div>
+
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">AM<span class="dot">.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Hire Me</a>
+  </nav>
+
+  <section class="page-hero">
+    <div class="orb orb-1"></div>
+    <div class="container">
+      <div class="page-hero-tag reveal">What I Offer</div>
+      <h1 class="page-hero-title reveal">Services Built<br />for <em>Results</em></h1>
+    </div>
+  </section>
+
+  <!-- Services Cards -->
+  <section class="section">
+    <div class="container">
+      <div class="services-grid">
+        <div class="service-card-big reveal">
+          <div class="service-icon-big">⬡</div>
+          <h3>Web Development</h3>
+          <p>From landing pages to complex web applications. I build fast, accessible, and scalable frontend and full-stack solutions using modern frameworks like React, Next.js, and Vue.</p>
+          <ul class="service-list">
+            <li>React / Next.js / Vue.js</li>
+            <li>Node.js REST & GraphQL APIs</li>
+            <li>Database architecture</li>
+            <li>Performance optimization</li>
+            <li>SEO & Core Web Vitals</li>
+          </ul>
+          <div class="service-price">From $3,000</div>
+        </div>
+
+        <div class="service-card-big reveal">
+          <div class="service-icon-big">◉</div>
+          <h3>UI/UX Design</h3>
+          <p>Research-driven design that delights users and drives business goals. I create intuitive interfaces backed by user data, not assumptions.</p>
+          <ul class="service-list">
+            <li>User research & testing</li>
+            <li>Wireframes & prototypes</li>
+            <li>Design system creation</li>
+            <li>Figma component libraries</li>
+            <li>Interaction design</li>
+          </ul>
+          <div class="service-price">From $1,500</div>
+        </div>
+
+        <div class="service-card-big reveal">
+          <div class="service-icon-big">◆</div>
+          <h3>Brand Identity</h3>
+          <p>Build a brand that people remember. I craft cohesive visual identities that communicate your values and stand out in crowded markets.</p>
+          <ul class="service-list">
+            <li>Logo design</li>
+            <li>Color & typography system</li>
+            <li>Brand guidelines</li>
+            <li>Social media kit</li>
+            <li>Print & packaging</li>
+          </ul>
+          <div class="service-price">From $2,000</div>
+        </div>
+
+        <div class="service-card-big reveal">
+          <div class="service-icon-big">◈</div>
+          <h3>Mobile Apps</h3>
+          <p>Cross-platform mobile applications that feel native on both iOS and Android. Built with React Native or Flutter for maximum reach and performance.</p>
+          <ul class="service-list">
+            <li>React Native development</li>
+            <li>Flutter development</li>
+            <li>App Store publishing</li>
+            <li>Push notifications</li>
+            <li>Offline capabilities</li>
+          </ul>
+          <div class="service-price">From $5,000</div>
+        </div>
+
+        <div class="service-card-big reveal">
+          <div class="service-icon-big">✦</div>
+          <h3>Motion & Animation</h3>
+          <p>Bring your digital products to life with purposeful animation. From micro-interactions to cinematic scroll experiences.</p>
+          <ul class="service-list">
+            <li>GSAP animations</li>
+            <li>Lottie & SVG animation</li>
+            <li>Scroll-driven effects</li>
+            <li>WebGL / Three.js</li>
+            <li>Video production</li>
+          </ul>
+          <div class="service-price">From $1,000</div>
+        </div>
+
+        <div class="service-card-big service-consult reveal">
+          <div class="service-icon-big">◐</div>
+          <h3>Strategy & Consulting</h3>
+          <p>Not sure where to start? Let's talk through your product vision, technology choices, and growth strategy in a focused consultation session.</p>
+          <ul class="service-list">
+            <li>Product strategy</li>
+            <li>Tech stack decisions</li>
+            <li>Code & design audits</li>
+            <li>Team mentoring</li>
+            <li>Roadmap planning</li>
+          </ul>
+          <div class="service-price">$200 / hour</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section process-section">
+    <div class="container">
+      <span class="section-tag">How I Work</span>
+      <h2 class="section-title reveal">My Creative <em>Process</em></h2>
+      <div class="process-steps">
+        <div class="process-step reveal">
+          <span class="process-num">01</span>
+          <h3>Discovery</h3>
+          <p>Deep dive into your goals, users, competitors, and existing systems. No assumptions — just research.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step reveal">
+          <span class="process-num">02</span>
+          <h3>Strategy</h3>
+          <p>Define scope, milestones, and tech stack. Align on success metrics before a single pixel is drawn.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step reveal">
+          <span class="process-num">03</span>
+          <h3>Design</h3>
+          <p>Wireframes → high-fidelity mockups → interactive prototypes. Iterate until it feels right.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step reveal">
+          <span class="process-num">04</span>
+          <h3>Build</h3>
+          <p>Clean, documented, tested code. Regular check-ins and demos keep you in the loop.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step reveal">
+          <span class="process-num">05</span>
+          <h3>Launch & Support</h3>
+          <p>Deploy, monitor, and iterate. I stay on for post-launch support to ensure everything runs perfectly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq-section">
+    <div class="container faq-layout">
+      <div class="faq-left">
+        <span class="section-tag">Common Questions</span>
+        <h2 class="reveal">Got <em>Questions?</em></h2>
+        <p class="reveal">If you don't find what you're looking for, reach out directly.</p>
+        <a href="contact.html" class="btn btn-primary reveal">Ask Me Directly →</a>
+      </div>
+      <div class="faq-right">
+        <div class="faq-item reveal">
+          <button class="faq-q">How long does a typical project take?</button>
+          <div class="faq-a">A landing page takes 1–2 weeks. A full web app ranges from 4–12 weeks depending on scope and complexity.</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q">Do you offer ongoing maintenance?</button>
+          <div class="faq-a">Yes! I offer monthly retainer packages for maintenance, updates, and feature additions.</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q">What does your process look like?</button>
+          <div class="faq-a">Discovery → Strategy → Design → Development → Testing → Launch → Support. You're involved at every step.</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q">Can you work with my existing team?</button>
+          <div class="faq-a">Absolutely. I collaborate with in-house designers, developers, and product managers all the time.</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q">Do you sign NDAs?</button>
+          <div class="faq-a">Yes. Your project details are always confidential. I'm happy to sign an NDA before any discussions.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="cta-bg"><div class="orb orb-3"></div></div>
+    <div class="container">
+      <h2 class="cta-title reveal">Ready to get <em>started?</em></h2>
+      <p class="reveal">Book a free 30-minute discovery call.</p>
+      <a href="contact.html" class="btn btn-primary btn-lg reveal">Book a Call →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">AM<span class="dot">.</span></a>
+        <p>Crafting digital experiences with purpose and precision.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Connect</h4>
+        <div class="social-links">
+          <a href="#">GitHub</a><a href="#">LinkedIn</a><a href="#">Dribbble</a><a href="#">Twitter</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Alex Mercer. All rights reserved.</span>
+      <span>Designed & Built with ♥</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

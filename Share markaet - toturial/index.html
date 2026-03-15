@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StockPulse — Live Market Intelligence</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══ LOADING SCREEN ═══ -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="logo-icon">◈</span>
+        <span>StockPulse</span>
+      </div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Connecting to markets…</p>
+    </div>
+  </div>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav class="nav" id="navbar">
+    <div class="nav-left">
+      <a href="#" class="logo">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">StockPulse</span>
+      </a>
+      <div class="nav-ticker" id="navTicker">
+        <div class="ticker-track" id="tickerTrack"></div>
+      </div>
+    </div>
+    <div class="nav-center">
+      <a href="#dashboard" class="nav-link active" data-section="dashboard">Dashboard</a>
+      <a href="#markets" class="nav-link" data-section="markets">Markets</a>
+      <a href="#watchlist" class="nav-link" data-section="watchlist">Watchlist</a>
+      <a href="#news" class="nav-link" data-section="news">News</a>
+    </div>
+    <div class="nav-right">
+      <div class="market-status" id="marketStatus">
+        <span class="status-dot"></span>
+        <span class="status-text">MARKET OPEN</span>
+      </div>
+      <div class="search-wrap">
+        <input type="text" id="searchInput" class="search-box" placeholder="Search symbol…" autocomplete="off" />
+        <div class="search-results" id="searchResults"></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO SECTION ═══ -->
+  <section class="hero" id="dashboard">
+    <div class="hero-bg">
+      <canvas id="heroCanvas"></canvas>
+    </div>
+    <div class="hero-content">
+      <div class="hero-headline">
+        <span class="hero-badge">Live Data Feed</span>
+        <h1 class="hero-title">Market<br /><em>Intelligence</em></h1>
+        <p class="hero-sub">Real-time analytics for every move the market makes.</p>
+      </div>
+      <div class="indices-grid" id="indicesGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ DASHBOARD STRIP ═══ -->
+  <section class="dashboard-strip">
+    <div class="strip-card" id="topGainer">
+      <p class="strip-label">Top Gainer</p>
+      <p class="strip-sym">—</p>
+      <p class="strip-val gain">—</p>
+    </div>
+    <div class="strip-card" id="topLoser">
+      <p class="strip-label">Top Loser</p>
+      <p class="strip-sym">—</p>
+      <p class="strip-val loss">—</p>
+    </div>
+    <div class="strip-card" id="mostActive">
+      <p class="strip-label">Most Active</p>
+      <p class="strip-sym">—</p>
+      <p class="strip-val">—</p>
+    </div>
+    <div class="strip-card" id="sectorLead">
+      <p class="strip-label">Leading Sector</p>
+      <p class="strip-sym">—</p>
+      <p class="strip-val gain">—</p>
+    </div>
+  </section>
+
+  <!-- ═══ MARKET OVERVIEW ═══ -->
+  <section class="section" id="markets">
+    <div class="section-header">
+      <h2 class="section-title">Market Overview</h2>
+      <div class="filter-row" id="filterRow">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="Technology">Technology</button>
+        <button class="filter-btn" data-filter="Finance">Finance</button>
+        <button class="filter-btn" data-filter="Healthcare">Healthcare</button>
+        <button class="filter-btn" data-filter="Consumer">Consumer</button>
+        <button class="filter-btn" data-filter="Energy">Energy</button>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="stock-table" id="stockTable">
+        <thead>
+          <tr>
+            <th data-sort="symbol">Symbol <span class="sort-icon">⇅</span></th>
+            <th data-sort="name">Company</th>
+            <th data-sort="price">Price <span class="sort-icon">⇅</span></th>
+            <th data-sort="change_pct">Change <span class="sort-icon">⇅</span></th>
+            <th data-sort="mktcap">Mkt Cap</th>
+            <th data-sort="pe">P/E</th>
+            <th data-sort="div">Dividend</th>
+            <th>Volume</th>
+            <th>Sparkline</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="stockTableBody">
+          <!-- Populated by JS -->
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ═══ STOCK DETAIL MODAL ═══ -->
+  <div class="modal-overlay" id="stockModal">
+    <div class="modal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-header">
+        <div>
+          <p class="modal-sector" id="modalSector">—</p>
+          <h2 class="modal-sym" id="modalSym">—</h2>
+          <p class="modal-name" id="modalName">—</p>
+        </div>
+        <div class="modal-price-block">
+          <p class="modal-price" id="modalPrice">—</p>
+          <p class="modal-change" id="modalChange">—</p>
+        </div>
+      </div>
+      <div class="modal-tabs">
+        <button class="mtab active" data-chart="line">Line</button>
+        <button class="mtab" data-chart="candle">Candle</button>
+      </div>
+      <div class="modal-chart-wrap">
+        <canvas id="modalChart"></canvas>
+      </div>
+      <div class="modal-stats" id="modalStats"></div>
+    </div>
+  </div>
+
+  <!-- ═══ SECTOR HEATMAP ═══ -->
+  <section class="section heatmap-section">
+    <div class="section-header">
+      <h2 class="section-title">Sector Performance</h2>
+      <p class="section-sub">Today's movement by sector</p>
+    </div>
+    <div class="heatmap-grid" id="heatmapGrid"></div>
+  </section>
+
+  <!-- ═══ WATCHLIST ═══ -->
+  <section class="section" id="watchlist">
+    <div class="section-header">
+      <h2 class="section-title">Watchlist</h2>
+      <span class="live-badge">● LIVE</span>
+    </div>
+    <div class="watchlist-grid" id="watchlistGrid"></div>
+  </section>
+
+  <!-- ═══ NEWS FEED ═══ -->
+  <section class="section" id="news">
+    <div class="section-header">
+      <h2 class="section-title">Market News</h2>
+      <p class="section-sub">Latest from the wire</p>
+    </div>
+    <div class="news-grid" id="newsGrid"></div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-icon">◈</span>
+        <span>StockPulse</span>
+      </div>
+      <p class="footer-note">Data is simulated for demonstration purposes. Not financial advice. © 2025 StockPulse.</p>
+      <p class="footer-api">Backend API: <code>http://localhost:8080/api/</code></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

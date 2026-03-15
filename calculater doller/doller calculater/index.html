@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live USD Currency Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="converter">
+    <h1>💵 Live USD Currency Converter</h1>
+
+    <div class="input-group">
+      <label for="usd">Enter Amount in USD ($):</label>
+      <input type="number" id="usd" placeholder="e.g. 10" min="0" step="0.01">
+    </div>
+
+    <div class="input-group">
+      <label for="currency">Convert to:</label>
+      <select id="currency">
+        <option value="INR">Indian Rupee (INR)</option>
+        <option value="EUR">Euro (EUR)</option>
+        <option value="GBP">British Pound (GBP)</option>
+        <option value="JPY">Japanese Yen (JPY)</option>
+        <option value="AUD">Australian Dollar (AUD)</option>
+        <option value="CAD">Canadian Dollar (CAD)</option>
+      </select>
+    </div>
+
+    <button id="convert">Convert</button>
+    <div id="result"></div>
+
+    <p class="note">💡 Uses live exchange rates from ExchangeRate API</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

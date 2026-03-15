@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Alex Mercer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+  <div class="loader" id="loader"><div class="loader-bar"></div><span class="loader-text">Loading...</span></div>
+
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">AM<span class="dot">.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Hire Me</a>
+  </nav>
+
+  <section class="page-hero">
+    <div class="orb orb-1"></div>
+    <div class="container">
+      <div class="page-hero-tag reveal">My Work</div>
+      <h1 class="page-hero-title reveal">Selected <em>Projects</em><br />& Case Studies</h1>
+    </div>
+  </section>
+
+  <!-- Filter Bar -->
+  <section class="section" style="padding-bottom:0">
+    <div class="container">
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Dev</button>
+        <button class="filter-btn" data-filter="design">UI/UX</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="all-projects-grid" id="projectsGrid">
+
+        <div class="proj-card reveal" data-cat="fullstack web">
+          <div class="proj-img"><div class="project-placeholder p1"></div>
+            <div class="proj-hover">
+              <span>Full-Stack</span>
+              <a href="#" class="proj-arrow">↗</a>
+            </div>
+          </div>
+          <div class="proj-meta">
+            <div class="proj-tags"><span>React</span><span>Node.js</span><span>PostgreSQL</span></div>
+            <h3>NexaBank — Digital Banking Platform</h3>
+            <p>Complete redesign & development of a fintech product used by 100k+ users. Real-time dashboards, AI-powered spending insights, and seamless onboarding flow.</p>
+            <div class="proj-footer">
+              <span class="proj-year">2024</span>
+              <a href="#" class="proj-link">Case Study →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card reveal" data-cat="design web">
+          <div class="proj-img"><div class="project-placeholder p2"></div>
+            <div class="proj-hover">
+              <span>UI/UX + Dev</span>
+              <a href="#" class="proj-arrow">↗</a>
+            </div>
+          </div>
+          <div class="proj-meta">
+            <div class="proj-tags"><span>Vue.js</span><span>Three.js</span><span>Figma</span></div>
+            <h3>Aura — 3D Portfolio Builder</h3>
+            <p>A creative CMS that lets designers build immersive 3D portfolio sites with no code. Powered by WebGL and a custom drag-and-drop interface.</p>
+            <div class="proj-footer"><span class="proj-year">2024</span><a href="#" class="proj-link">Case Study →</a></div>
+          </div>
+        </div>
+
+        <div class="proj-card reveal" data-cat="fullstack web">
+          <div class="proj-img"><div class="project-placeholder p3"></div>
+            <div class="proj-hover">
+              <span>Full-Stack</span>
+              <a href="#" class="proj-arrow">↗</a>
+            </div>
+          </div>
+          <div class="proj-meta">
+            <div class="proj-tags"><span>Next.js</span><span>Stripe</span><span>Prisma</span></div>
+            <h3>Lumé — Luxury E-Commerce</h3>
+            <p>High-end fashion e-commerce with 3D product previews, AR try-on, and custom checkout experience optimized for conversion.</p>
+            <div class="proj-footer"><span class="proj-year">2023</span><a href="#" class="proj-link">Case Study →</a></div>
+          </div>
+        </div>
+
+        <div class="proj-card reveal" data-cat="mobile design">
+          <div class="proj-img"><div class="project-placeholder p4"></div>
+            <div class="proj-hover">
+              <span>Mobile App</span>
+              <a href="#" class="proj-arrow">↗</a>
+            </div>
+          </div>
+          <div class="proj-meta">
+            <div class="proj-tags"><span>React Native</span><span>Firebase</span></div>
+            <h3>Moodly — Mental Wellness App</h3>
+            <p>A beautifully designed mood-tracking app with AI journaling prompts, daily affirmations, and progress visualizations.</p>
+            <div class="proj-footer"><span class="proj-year">2023</span><a href="#" class="proj-link">Case Study →</a></div>
+          </div>
+        </div>
+
+        <div class="proj-card reveal" data-cat="design">
+          <div class="proj-img"><div class="project-placeholder p5"></div>
+            <div class="proj-hover">
+              <span>Brand Design</span>
+              <a href="#" class="proj-arrow">↗</a>
+            </div>
+          </div>
+          <div class="proj-meta">
+            <div class="proj-tags"><span>Figma</span><span>Brand Identity</span></div>
+            <h3>Forêt — Eco Brand Identity</h3>
+            <p>Complete visual identity for a sustainable fashion label — logo, typography system, packaging design, and brand guidelines.</p>
+            <div class="proj-footer"><span class="proj-year">2023</span><a href="#" class="proj-link">Case Study →</a></div>
+          </div>
+        </div>
+
+        <div class="proj-card reveal" data-cat="web fullstack">
+          <div class="proj-img"><div class="project-placeholder p6"></div>
+            <div class="proj-hover">
+              <span>SaaS Product</span>
+              <a href="#" class="proj-arrow">↗</a>
+            </div>
+          </div>
+          <div class="proj-meta">
+            <div class="proj-tags"><span>React</span><span>GraphQL</span><span>AWS</span></div>
+            <h3>Synapse — Team Collaboration Tool</h3>
+            <p>Real-time collaborative workspace for remote teams — whiteboards, project tracking, video calls, and AI meeting notes.</p>
+            <div class="proj-footer"><span class="proj-year">2022</span><a href="#" class="proj-link">Case Study →</a></div>
+          </div>
+        </div>
+
+        <div class="proj-card reveal" data-cat="mobile">
+          <div class="proj-img"><div class="project-placeholder p1"></div>
+            <div class="proj-hover">
+              <span>Mobile App</span>
+              <a href="#" class="proj-arrow">↗</a>
+            </div>
+          </div>
+          <div class="proj-meta">
+            <div class="proj-tags"><span>Flutter</span><span>Node.js</span></div>
+            <h3>Velo — Bike Sharing App</h3>
+            <p>Smart city bike-sharing app with real-time GPS, gamified rewards, and integrated payment for 50+ cities.</p>
+            <div class="proj-footer"><span class="proj-year">2022</span><a href="#" class="proj-link">Case Study →</a></div>
+          </div>
+        </div>
+
+        <div class="proj-card reveal" data-cat="web design">
+          <div class="proj-img"><div class="project-placeholder p2"></div>
+            <div class="proj-hover">
+              <span>Web Experience</span>
+              <a href="#" class="proj-arrow">↗</a>
+            </div>
+          </div>
+          <div class="proj-meta">
+            <div class="proj-tags"><span>GSAP</span><span>WebGL</span></div>
+            <h3>Eclipse — Immersive Brand Site</h3>
+            <p>Award-winning agency website featuring scroll-driven animations, particle systems, and custom WebGL shader backgrounds.</p>
+            <div class="proj-footer"><span class="proj-year">2022</span><a href="#" class="proj-link">Case Study →</a></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="cta-bg"><div class="orb orb-3"></div></div>
+    <div class="container">
+      <h2 class="cta-title reveal">Your project could be <em>next</em></h2>
+      <p class="reveal">Let's collaborate to create something memorable.</p>
+      <a href="contact.html" class="btn btn-primary btn-lg reveal">Start a Project →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">AM<span class="dot">.</span></a>
+        <p>Crafting digital experiences with purpose and precision.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Connect</h4>
+        <div class="social-links">
+          <a href="#">GitHub</a><a href="#">LinkedIn</a><a href="#">Dribbble</a><a href="#">Twitter</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Alex Mercer. All rights reserved.</span>
+      <span>Designed & Built with ♥</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

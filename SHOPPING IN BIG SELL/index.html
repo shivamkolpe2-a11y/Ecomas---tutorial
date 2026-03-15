@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MegaShop - Online Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Mega<span>Shop</span></div>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="filterProducts('all')">Home</a></li>
+                <li><a href="#" onclick="filterProducts('electronics')">Electronics</a></li>
+                <li><a href="#" onclick="filterProducts('fashion')">Fashion</a></li>
+                <li><a href="#" onclick="filterProducts('home')">Home & Living</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon" onclick="toggleCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to the Biggest Sale of the Year</h1>
+        <p>Get up to 50% off on all electronics and fashion items.</p>
+        <button onclick="document.getElementById('product-container').scrollIntoView()">Shop Now</button>
+    </section>
+
+    <main>
+        <h2 class="section-title">Featured Products</h2>
+        <div class="container" id="product-container">
+            </div>
+    </main>
+
+    <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <span class="close-cart" onclick="toggleCart()">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <p>Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <h3>Total: $<span id="cart-total">0.00</span></h3>
+            <button class="checkout-btn" onclick="checkout()">Checkout</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 MegaShop Inc. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
